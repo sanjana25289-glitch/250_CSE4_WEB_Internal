@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f1e8;
+}
+
+/* Header */
+header {
+    background-color: #503629;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 8px;
+}
+
+/* Navigation */
+nav {
+    background-color: #30221b;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-size: 17px;
+}
+
+nav a:hover {
+    color: #e6b87a;
+}
+
+/* Search Section */
+.search {
+    text-align: center;
+    padding: 40px;
+    background-color: #e8d6c3;
+}
+
+.search h2 {
+    margin-bottom: 20px;
+    color: #503629;
+}
+
+input {
+    padding: 12px;
+    width: 300px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #704b35;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #30221b;
+}
+
+/* Book Section */
+.heading {
+    text-align: center;
+    margin: 30px;
+    color: #503629;
+}
+
+.books {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 20px 40px;
+}
+
+.book {
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+.book img {
+    width: 150px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.book h3 {
+    margin: 12px;
+    color: #503629;
+}
+
+.book p {
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.book h4 {
+    color: #a0522d;
+    margin-bottom: 12px;
+}
+
+/* Categories */
+.categories {
+    text-align: center;
+    background-color: #e8d6c3;
+    padding: 30px;
+    margin-top: 30px;
+}
+
+.categories h2 {
+    margin-bottom: 15px;
+    color: #503629;
+}
+
+/* Footer */
+footer {
+    background-color: #30221b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
